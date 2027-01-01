@@ -11,3 +11,5 @@ if ! [[ $a =~ $num && $b =~ $num ]]; then
 fi
 
 echo "Addition: $a + $b = $((a + b))"
+
+echo "substraction: $a + $b = $((a - b))"
